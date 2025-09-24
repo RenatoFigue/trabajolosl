@@ -1,0 +1,153 @@
+@font-face {
+    font-family: segoi-ui;
+    src: url('../segoe-ui-4-cufonfonts/Segoe\ UI.ttf');
+}
+
+body {
+    font-family: segoi-ui;
+}
+
+#contenedor-logo{
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+
+}
+
+img.img_logo {
+    height: 45px;
+    width: 155px;
+    padding:0px 67px 0px 0px;
+}
+
+img.img-text{
+    width: 150px;
+    height: auto;    
+    position: static;    
+    right: auto;
+
+}
+
+h1 {
+    font-size: 3.8rem;
+    color: #053477;
+    font-weight:lighter;
+    margin:0px 0px 0px 0px;
+  }
+
+.contenedor-background {
+    position: relative;   
+    width: 100%;          
+    display: inline-block;
+}
+
+.background_imagen {
+    width: 100%;
+    display: block;
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+}
+
+.titulos {
+    position: absolute;
+    top: 42%;
+    left: 20%;
+    z-index: 3;
+}
+
+h2{
+    font-size: 5rem;
+    color: #2A4B7A ;
+    margin:0px 0px 0px 0px;
+}
+
+#titulo2{
+    position: absolute;
+    width: 295px;
+    top: 191%;
+    margin:0px 0px 0px 80px;
+}
+
+
+
+p{
+    font-size: 1.8rem;
+    color: #053477;
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+}
+
+h3{
+
+    font-size: 2.5rem;
+    color: #F75F1C;
+
+}
+
+.contenedor-nuestro_trabajo{
+    position:relative;
+    left:340px;
+    top:300px;
+    margin:0px 0px 0px 180px;
+}
+
+.contenedor-contenido{
+    position: relative;
+    width: 666px;
+    text-align: center;
+    left: 199px;
+    bottom:237px;
+}
+
+
+
+.sub-titulos{
+    display: flex;
+    justify-content: center; 
+    align-items: right;
+}
+
+nav ul {
+    list-style: none;      
+    padding: 0;
+    margin: 0;
+    display: flex;          
+    gap: 15px;             
+}
+
+nav li {
+    display: inline;       
+}
+
+nav a {
+    text-decoration: none; 
+    color: #053477;
+}
+
+nav a.inicio{
+    background: #0D6EFD;
+    border-radius: 3px;
+    color:white;
+    font-weight: bolder;
+    padding: 9px 9px 9px 9px;
+}
+
+#titulo3{
+    display: flex;
+    justify-content: center; 
+    height: 100px;
+}
+
+#title3{
+    padding:30px;
+}
